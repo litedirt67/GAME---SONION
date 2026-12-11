@@ -1,0 +1,6 @@
+{
+  "name": "Vortex 3D PvP Arena",
+  "description": "Next-generation 3D PvP competitive gaming platform with real-time multiplayer, custom arenas, voice chat, leaderboards, and tournament modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
